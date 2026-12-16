@@ -1,0 +1,46 @@
+[
+  {
+    "url": "https://api.github.com/repos/gharvey135/integration-patterns/pulls/44",
+    "html_url": "https://github.com/gharvey135/integration-patterns/pull/44",
+    "id": 4000044,
+    "number": 44,
+    "state": "open",
+    "title": "Rotate WMS token automatically",
+    "user": {
+      "login": "gharvey135",
+      "id": 2788539,
+      "type": "User"
+    },
+    "draft": false,
+    "created_at": "2026-12-09T10:00:00Z",
+    "updated_at": "2026-12-15T23:00:00Z",
+    "head": {
+      "ref": "fix-44"
+    },
+    "base": {
+      "ref": "main"
+    }
+  },
+  {
+    "url": "https://api.github.com/repos/gharvey135/integration-patterns/pulls/43",
+    "html_url": "https://github.com/gharvey135/integration-patterns/pull/43",
+    "id": 4000043,
+    "number": 43,
+    "state": "open",
+    "title": "Batch ERP writes 25 per 10s window",
+    "user": {
+      "login": "gharvey135",
+      "id": 2788539,
+      "type": "User"
+    },
+    "draft": true,
+    "created_at": "2026-12-09T10:00:00Z",
+    "updated_at": "2026-12-12T16:45:00Z",
+    "head": {
+      "ref": "fix-43"
+    },
+    "base": {
+      "ref": "main"
+    }
+  }
+]

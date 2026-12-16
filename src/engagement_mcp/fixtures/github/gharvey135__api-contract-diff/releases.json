@@ -1,0 +1,13 @@
+[
+  {
+    "url": "https://api.github.com/repos/gharvey135/api-contract-diff/releases/1",
+    "html_url": "https://github.com/gharvey135/api-contract-diff/releases/tag/v0.6.0",
+    "id": 5000000,
+    "tag_name": "v0.6.0",
+    "name": "Request body diffing",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2026-12-02T19:00:00Z",
+    "created_at": "2026-12-02T19:00:00Z"
+  }
+]

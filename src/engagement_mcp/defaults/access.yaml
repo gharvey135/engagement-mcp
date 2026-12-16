@@ -1,0 +1,33 @@
+# Who can reach which source, and which customers.
+# Copy this file, point ENGAGEMENT_ACCESS_CONFIG at the copy, and replace the demo users.
+#
+# A tool is visible to a role if the role can reach at least one source the tool reads:
+#   engagement_status, open_risks, recent_changes -> github, notion, postgres
+#   search_engagement_docs                       -> notion
+#   sync_health                                  -> postgres
+
+roles:
+  engineer:
+    sources: [github, postgres]
+  account_manager:
+    sources: [notion, postgres]
+  lead:
+    sources: [github, notion, postgres]
+
+users:
+  # stdio: identity comes from ENGAGEMENT_USER.
+  # HTTP: identity comes from a bearer token; only its SHA-256 is stored here.
+  # The three demo tokens are "demo-token-<name>". They are public; never use them outside localhost.
+  # Generate real ones with: engagement-mcp hash-token
+  - name: priya
+    role: engineer
+    customers: [northwind-freight]
+    token_sha256: 1297bff5cc6ad64e9eaed649952fb471aeb6d7a7d1c74ffca05f882ae953db60
+  - name: marcus
+    role: account_manager
+    customers: [northwind-freight, lumen-health]
+    token_sha256: 65eb93e475c20b9457a1550f4be98f5c39b2af9332aa10c924aa859bbe53b499
+  - name: georgia
+    role: lead
+    customers: "*"
+    token_sha256: 1fa6b7e6839e64f5fc9ef194ef899c5177dbdd3c36e6f2a656c035e88664336a

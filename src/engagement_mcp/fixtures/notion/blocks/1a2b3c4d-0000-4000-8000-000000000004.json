@@ -1,0 +1,60 @@
+{
+  "object": "list",
+  "results": [
+    {
+      "object": "block",
+      "id": "b-79072319",
+      "type": "heading_2",
+      "has_children": false,
+      "heading_2": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Open decisions"
+            },
+            "plain_text": "Open decisions"
+          }
+        ]
+      }
+    },
+    {
+      "object": "block",
+      "id": "b-53929365",
+      "type": "to_do",
+      "has_children": false,
+      "to_do": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Reject ADT messages without PID-3, or route them to a manual queue? due 2026-12-18"
+            },
+            "plain_text": "Reject ADT messages without PID-3, or route them to a manual queue? due 2026-12-18"
+          }
+        ],
+        "checked": false
+      }
+    },
+    {
+      "object": "block",
+      "id": "b-50448545",
+      "type": "to_do",
+      "has_children": false,
+      "to_do": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Use the hospital MPI as the identifier source. Decided 2026-11-30"
+            },
+            "plain_text": "Use the hospital MPI as the identifier source. Decided 2026-11-30"
+          }
+        ],
+        "checked": true
+      }
+    }
+  ],
+  "has_more": false,
+  "next_cursor": null
+}

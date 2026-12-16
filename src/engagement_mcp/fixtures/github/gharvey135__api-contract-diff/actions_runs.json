@@ -1,0 +1,17 @@
+{
+  "total_count": 412,
+  "workflow_runs": [
+    {
+      "id": 12000001,
+      "name": "tests",
+      "head_branch": "main",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "push",
+      "created_at": "2026-12-14T08:40:00Z",
+      "updated_at": "2026-12-14T08:40:00Z",
+      "html_url": "https://github.com/gharvey135/api-contract-diff/actions/runs/12000001",
+      "run_number": 412
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# One entry per customer engagement. Copy, edit, and point ENGAGEMENT_CUSTOMERS_CONFIG at the copy.
+#
+# github_repo          owner/name of the customer integration repo
+# notion_title_prefix  pages whose title starts with this belong to the customer
+#                      (e.g. "Northwind Freight - Decision log")
+# sync_customer_id     customer_id in the sync_runs table
+# stale_sync_hours     an integration with no successful run for longer than this is stale
+#
+# The two demo repos are real public repositories, so a GITHUB_TOKEN (or no token at
+# all, within GitHub's unauthenticated limit) returns live data for them. Demo mode
+# serves synthetic fixture responses for the same repo names instead.
+
+customers:
+  northwind-freight:
+    display_name: Northwind Freight
+    github_repo: gharvey135/integration-patterns
+    notion_title_prefix: Northwind Freight
+    sync_customer_id: northwind-freight
+    stale_sync_hours: 6
+  lumen-health:
+    display_name: Lumen Health
+    github_repo: gharvey135/api-contract-diff
+    notion_title_prefix: Lumen Health
+    sync_customer_id: lumen-health
+    stale_sync_hours: 12

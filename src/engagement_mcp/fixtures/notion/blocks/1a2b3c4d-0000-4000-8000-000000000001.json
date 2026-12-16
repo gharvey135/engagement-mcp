@@ -1,0 +1,95 @@
+{
+  "object": "list",
+  "results": [
+    {
+      "object": "block",
+      "id": "b-79072319",
+      "type": "heading_2",
+      "has_children": false,
+      "heading_2": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Open decisions"
+            },
+            "plain_text": "Open decisions"
+          }
+        ]
+      }
+    },
+    {
+      "object": "block",
+      "id": "b-94426603",
+      "type": "to_do",
+      "has_children": false,
+      "to_do": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Who owns WMS token rotation after go-live: customer IT or us? due 2026-12-05"
+            },
+            "plain_text": "Who owns WMS token rotation after go-live: customer IT or us? due 2026-12-05"
+          }
+        ],
+        "checked": false
+      }
+    },
+    {
+      "object": "block",
+      "id": "b-71929774",
+      "type": "to_do",
+      "has_children": false,
+      "to_do": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Accept 10s stale inventory in exchange for batched ERP writes, due 2026-12-20"
+            },
+            "plain_text": "Accept 10s stale inventory in exchange for batched ERP writes, due 2026-12-20"
+          }
+        ],
+        "checked": false
+      }
+    },
+    {
+      "object": "block",
+      "id": "b-84951021",
+      "type": "heading_2",
+      "has_children": false,
+      "heading_2": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Decided"
+            },
+            "plain_text": "Decided"
+          }
+        ]
+      }
+    },
+    {
+      "object": "block",
+      "id": "b-41250101",
+      "type": "to_do",
+      "has_children": false,
+      "to_do": {
+        "rich_text": [
+          {
+            "type": "text",
+            "text": {
+              "content": "Order sync goes through a queue; ERP allows 40 req/min. Decided 2026-11-20"
+            },
+            "plain_text": "Order sync goes through a queue; ERP allows 40 req/min. Decided 2026-11-20"
+          }
+        ],
+        "checked": true
+      }
+    }
+  ],
+  "has_more": false,
+  "next_cursor": null
+}

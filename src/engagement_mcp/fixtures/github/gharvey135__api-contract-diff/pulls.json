@@ -1,0 +1,24 @@
+[
+  {
+    "url": "https://api.github.com/repos/gharvey135/api-contract-diff/pulls/13",
+    "html_url": "https://github.com/gharvey135/api-contract-diff/pull/13",
+    "id": 4000013,
+    "number": 13,
+    "state": "open",
+    "title": "Enum removal is breaking",
+    "user": {
+      "login": "gharvey135",
+      "id": 2788539,
+      "type": "User"
+    },
+    "draft": false,
+    "created_at": "2026-12-09T10:00:00Z",
+    "updated_at": "2026-12-14T08:15:00Z",
+    "head": {
+      "ref": "fix-13"
+    },
+    "base": {
+      "ref": "main"
+    }
+  }
+]

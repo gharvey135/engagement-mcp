@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://api.github.com/repos/gharvey135/api-contract-diff/issues/12",
+    "html_url": "https://github.com/gharvey135/api-contract-diff/issues/12",
+    "id": 3000012,
+    "number": 12,
+    "title": "Classify enum value removal as breaking",
+    "user": {
+      "login": "customer-it",
+      "id": 3891118,
+      "type": "User"
+    },
+    "state": "open",
+    "labels": [
+      {
+        "id": 900,
+        "name": "enhancement",
+        "color": "d73a4a"
+      }
+    ],
+    "comments": 2,
+    "created_at": "2026-12-01T15:04:11Z",
+    "updated_at": "2026-12-13T11:00:00Z",
+    "body": "See linked runbook."
+  }
+]

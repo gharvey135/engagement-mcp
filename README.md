@@ -23,8 +23,6 @@ Postgres still answer, and the response says exactly what is missing or cached.
 - [Two packagings: MCP server and agent skill](#two-packagings-mcp-server-and-agent-skill)
 - [Results](#results)
 - [Security](#security)
-- [Limitations](#limitations)
-
 ## What it is for
 
 A forward-deployed or solutions engineer running several customer integrations
@@ -386,24 +384,6 @@ sources block: {'github': 'ok', 'notion': 'not_configured', 'postgres': 'not_con
   there is nothing to act through: every tool is read-only.
 - **Least visibility.** Tools are hidden per role, refused at call time, and
   customer scoping hides which other customers exist.
-
-## Limitations
-
-- Cache, circuit breaker and GitHub reset time are in process memory. A restarted
-  stdio server starts cold; several HTTP replicas would not share them.
-- Notion pages are assigned to customers by title prefix. A page shared with the
-  integration and titled with another customer's prefix would show up under that
-  customer. A Notion database with a Customer property would be stronger.
-- The demo GitHub and Notion responses are hand-written fixtures in the real API
-  shapes, not recordings, and their dates are fixed, so `recent_changes` in demo
-  mode only shows them for spans that reach back to early December 2026.
-- One Postgres connection per call, no pool. Fine for a handful of users, not for
-  a busy shared server.
-- The HTTP transport authenticates with static bearer tokens. It does not
-  implement OAuth; put it behind your own identity-aware proxy for anything beyond
-  a small team.
-- Roles are coarse (three, by source). There is no per-repo or per-page
-  permission below the customer level.
 
 ## Layout
 
